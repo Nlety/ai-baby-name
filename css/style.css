@@ -1,0 +1,44 @@
+* {
+    font-family: 'Inter', sans-serif;
+}
+
+#settings-modal.show {
+    display: flex;
+}
+
+.name-card {
+    flex-shrink: 0;
+    width: 280px;
+    background: linear-gradient(135deg, #fdf2f8, #fef3c7);
+    border-radius: 1.5rem;
+    padding: 2rem;
+    text-align: center;
+    scroll-snap-align: center;
+    box-shadow: 0 10px 40px rgba(236, 72, 153, 0.15);
+    transition: transform 0.3s;
+}
+
+.name-card:hover {
+    transform: translateY(-8px);
+}
+
+.name-card .name-text {
+    font-family: 'ZCOOL XiaoWei', serif;
+    font-size: 3rem;
+    color: #be185d;
+    margin-bottom: 0.5rem;
+}
+
+.name-card .name-meaning {
+    color: #9d174d;
+    font-size: 0.875rem;
+    line-height: 1.6;
+}
+
+.name-card .name-analysis {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px dashed #fda4af;
+    font-size: 0.75rem;
+    color: #f472b6;
+}
